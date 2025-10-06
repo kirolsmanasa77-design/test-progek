@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Fish Market</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-blue-600 to-blue-800 text-white shadow-lg sticky top-0 z-50">
+    <div class="container mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-2xl font-bold tracking-wide">🐟 Ocean Fresh Market</h1>
+      <nav class="space-x-6 hidden md:block">
+        <a href="#about" class="hover:text-yellow-300 transition">About</a>
+        <a href="#products" class="hover:text-yellow-300 transition">Products</a>
+        <a href="#gallery" class="hover:text-yellow-300 transition">Gallery</a>
+        <a href="#contact" class="hover:text-yellow-300 transition">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative h-screen flex items-center justify-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1501594907352-04cda38ebc29?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');">
+    <div class="bg-black/50 absolute inset-0"></div>
+    <div class="relative z-10 text-center text-white px-6">
+      <h2 class="text-5xl md:text-6xl font-bold mb-6 hero-text">Fresh From The Ocean</h2>
+      <p class="text-xl md:text-2xl mb-8 fade-text">Daily Catch • Premium Quality • Delivered Fresh</p>
+      <a href="#products" class="px-6 py-3 bg-yellow-400 text-black font-semibold rounded-lg hover:bg-yellow-500 transition">Explore Products</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 container mx-auto px-6">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h3 class="text-4xl font-bold mb-6">Who We Are</h3>
+        <p class="text-lg leading-relaxed mb-4">
+          Ocean Fresh Market has been serving customers with the finest and freshest seafood since 1990. Our mission is to deliver the best ocean products to your table.
+        </p>
+        <p class="text-lg leading-relaxed">
+          We partner with trusted fishermen to ensure sustainability and quality, making us one of the leading seafood markets in the region.
+        </p>
+      </div>
+      <div class="relative group">
+        <img src="https://images.unsplash.com/photo-1617196039925-60f63218e82e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" class="rounded-2xl shadow-lg transform group-hover:scale-105 transition duration-500" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="py-20 bg-gray-100">
+    <div class="container mx-auto px-6">
+      <h3 class="text-4xl font-bold text-center mb-12">Our Products</h3>
+      <div class="grid md:grid-cols-3 gap-10">
+        <div class="bg-white rounded-2xl shadow-lg p-6 product-card cursor-pointer">
+          <img src="https://images.unsplash.com/photo-1617191514204-50e36b3a06c2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="rounded-xl mb-4" />
+          <h4 class="text-2xl font-semibold mb-2">Fresh Salmon</h4>
+          <p class="text-gray-600">High-quality Atlantic salmon rich in omega-3 and perfect for grilling.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg p-6 product-card cursor-pointer">
+          <img src="https://images.unsplash.com/photo-1622199118810-c4e4a44a0706?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="rounded-xl mb-4" />
+          <h4 class="text-2xl font-semibold mb-2">Bluefin Tuna</h4>
+          <p class="text-gray-600">Sashimi-grade tuna, ideal for sushi lovers and seafood connoisseurs.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg p-6 product-card cursor-pointer">
+          <img src="https://images.unsplash.com/photo-1598514982853-80a5c7084a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="rounded-xl mb-4" />
+          <h4 class="text-2xl font-semibold mb-2">Lobsters</h4>
+          <p class="text-gray-600">Premium Maine lobsters freshly caught and delivered to your home.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="py-20 container mx-auto px-6">
+    <h3 class="text-4xl font-bold text-center mb-12">Gallery</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <img src="https://images.unsplash.com/photo-1514512364185-4c4b1e3f4a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="rounded-xl shadow-md hover:scale-105 transition duration-500" />
+      <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREpWEnRrnc_wGxS1yxge26iSvE7nOtFNbivg&s500" />
+      <img src=" data:image/jpeg;base64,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" />
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-gray-100">
+    <div class="container mx-auto px-6 text-center">
+      <h3 class="text-4xl font-bold mb-6">Get in Touch</h3>
+      <p class="mb-6 text-lg">Have questions or want to place an order? Reach out to us!</p>
+      <a href="mailto:info@oceanfresh.com" class="px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition">Contact Us</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-800 text-white py-8 text-center">
+    <p>&copy; 2025 Ocean Fresh Market. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Fade in text
+    gsap.from(".fade-text", { opacity: 0, y: 50, duration: 1.5 });
+
+    // Hero text animation
+    gsap.from(".hero-text", { scale: 0.8, opacity: 0, duration: 1, delay: 0.5 });
+
+    // Slide in About section
+    gsap.from("#about h3", { x: -100, opacity: 0, duration: 1, scrollTrigger: { trigger: "#about", start: "top 80%" } });
+
+    // Stagger cards
+    gsap.from(".product-card", { y: 50, opacity: 0, stagger: 0.3, duration: 1, scrollTrigger: { trigger: "#products", start: "top 80%" } });
+
+    // Gallery parallax effect
+    gsap.to("#gallery img", { y: -50, scrollTrigger: { trigger: "#gallery", scrub: true } });
+
+    // 3D hover effect on product cards
+    document.querySelectorAll(".product-card").forEach(card => {
+      card.addEventListener("mousemove", e => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const rotateX = ((y / rect.height) - 0.5) * 10;
+        const rotateY = ((x / rect.width) - 0.5) * -10;
+        card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+      });
+      card.addEventListener("mouseleave", () => {
+        card.style.transform = "rotateX(0) rotateY(0)";
+      });
+    });
+  </script>
+</body>
+</html>
